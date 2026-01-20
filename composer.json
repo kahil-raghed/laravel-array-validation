@@ -1,0 +1,30 @@
+{
+  "name": "kahil-raghed/laravel-array-validation",
+  "description": "Custom validation rules to reduce array validation time from O(n*n)",
+  "type": "library",
+  "require": {
+    "illuminate/support": "^10.0||^11.0||^12.0",
+    "illuminate/validation": "^10.0||^11.0||^12.0",
+    "illuminate/database": "^10.0||^11.0||^12.0",
+    "ramsey/collection": "^2.1"
+  },
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "LaravelArrayValidation\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Raghed Kahil",
+      "email": "kahilraghed@gmail.com"
+    }
+  ],
+  "extra": {
+    "laravel": {
+      "providers": [
+        "LaravelArrayValidation\\Providers\\ServiceProvider"
+      ]
+    }
+  }
+}
